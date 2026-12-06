@@ -1,0 +1,229 @@
+{
+ "surum": 1,
+ "zaman": "2026-12-06T11:05:30.274Z",
+ "commit": "dd2df3a",
+ "otomatSurum": "2.2.20",
+ "durum": "gecti",
+ "gecti": 9234,
+ "kaldi": 208,
+ "yeni": 0,
+ "acik": 0,
+ "saniye": 14255,
+ "takimlar": {
+  "ana-dugme": {
+   "gecti": 87,
+   "kaldi": 61,
+   "yeni": 0
+  },
+  "bilanco-demirbas": {
+   "gecti": 307,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "ekran-denetimi": {
+   "gecti": 5963,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "giris-doldur": {
+   "gecti": 45,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "isletme": {
+   "gecti": 127,
+   "kaldi": 66,
+   "yeni": 0
+  },
+  "kdv": {
+   "gecti": 78,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "sgk-hesap": {
+   "gecti": 275,
+   "kaldi": 14,
+   "yeni": 0
+  },
+  "toplu": {
+   "gecti": 255,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "xslt": {
+   "gecti": 4,
+   "kaldi": 1,
+   "yeni": 0
+  },
+  "faturalar": {
+   "gecti": 0,
+   "kaldi": 1,
+   "yeni": 0
+  },
+  "bilanco-secim": {
+   "gecti": 30,
+   "kaldi": 1,
+   "yeni": 0
+  },
+  "esitleme": {
+   "gecti": 50,
+   "kaldi": 3,
+   "yeni": 0
+  },
+  "hata-goruntu": {
+   "gecti": 5,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "kahya": {
+   "gecti": 14,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "luca-giris": {
+   "gecti": 43,
+   "kaldi": 1,
+   "yeni": 0
+  },
+  "sgk-giris": {
+   "gecti": 223,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "tam-sayfa": {
+   "gecti": 35,
+   "kaldi": 12,
+   "yeni": 0
+  },
+  "bilanco-utts": {
+   "gecti": 81,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "gece": {
+   "gecti": 19,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "gorunum": {
+   "gecti": 11,
+   "kaldi": 24,
+   "yeni": 0
+  },
+  "hesap": {
+   "gecti": 50,
+   "kaldi": 1,
+   "yeni": 0
+  },
+  "kdv-kontrol-tablo": {
+   "gecti": 2,
+   "kaldi": 6,
+   "yeni": 0
+  },
+  "kontrol": {
+   "gecti": 205,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "luca-cikis": {
+   "gecti": 21,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "sgk-bordro": {
+   "gecti": 35,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "atlas": {
+   "gecti": 98,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "dar-pencere": {
+   "gecti": 0,
+   "kaldi": 2,
+   "yeni": 0
+  },
+  "genel-bakis": {
+   "gecti": 0,
+   "kaldi": 1,
+   "yeni": 0
+  },
+  "kindra": {
+   "gecti": 18,
+   "kaldi": 4,
+   "yeni": 0
+  },
+  "logo": {
+   "gecti": 11,
+   "kaldi": 3,
+   "yeni": 0
+  },
+  "muhasebe": {
+   "gecti": 142,
+   "kaldi": 1,
+   "yeni": 0
+  },
+  "pencere": {
+   "gecti": 39,
+   "kaldi": 1,
+   "yeni": 0
+  },
+  "site-panel": {
+   "gecti": 56,
+   "kaldi": 5,
+   "yeni": 0
+  },
+  "bilanco": {
+   "gecti": 273,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "bilanco-duzeltme": {
+   "gecti": 35,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "bilanco-fis-z": {
+   "gecti": 89,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "bilanco-muavin": {
+   "gecti": 119,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "donem": {
+   "gecti": 100,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "duman": {
+   "gecti": 11,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "efatura": {
+   "gecti": 6,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "kesif": {
+   "gecti": 41,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "kucuk-ekran": {
+   "gecti": 91,
+   "kaldi": 0,
+   "yeni": 0
+  },
+  "sgk-pusula": {
+   "gecti": 140,
+   "kaldi": 0,
+   "yeni": 0
+  }
+ }
+}
